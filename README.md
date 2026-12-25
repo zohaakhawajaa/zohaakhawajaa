@@ -1,12 +1,12 @@
 ﻿<div align="center">
-  <img src="./assets/banner.svg" alt="Zoha Khawaja — Machine Learning & AI Engineer" width="100%" />
+  <img src="./assets/banner.svg" alt="Zoha Khawaja — AI/ML Engineer & Data Scientist · Computer Vision, Generative AI, Tableau BI" width="100%" />
 </div>
 
 <div align="center">
-  <img src="./assets/typing.svg" alt="Machine Learning Engineer · AI Developer · Python Developer · Computer Vision Enthusiast" width="640" />
+  <img src="./assets/typing.svg" alt="Data Scientist · Computer Vision Engineer · Generative AI Developer · Tableau BI Builder · Python ML Engineer" width="720" />
 </div>
 
-<h3 align="center">Machine Learning &amp; AI Engineering · Python Development</h3>
+<h3 align="center">Machine Learning &amp; AI Engineering · Computer Vision · Data Science</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zoha-khawaja-99671831b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,22 +15,41 @@
   <a href="mailto:zohaakhawajaa@gmail.com"><img src="https://img.shields.io/badge/Email-3b82f6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/YOLOv8-22D3EE?style=flat-square" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+</p>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</div>
+
+<div align="center">
+  <img src="./assets/terminal.svg" alt="Animated ML pipeline terminal — dataset verification, YOLOv8 + XGBoost + CNN/LSTM, MobileNetV2, FlyRank capstone, pytest suites, Tableau dashboard" width="100%" />
+</div>
+
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## About Me
 
-I'm a **BS Software Engineering** student who builds ML and AI systems **end-to-end** — from data collection and preprocessing through model training, evaluation, and deployment. My focus areas are **Machine Learning, Deep Learning, and Generative AI**, with a particular interest in computer vision, LLM-powered applications, and production-style workflows.
+I'm a **BS Software Engineering** student who builds ML and AI systems **end-to-end** — from data collection and preprocessing through model training, evaluation, and deployment. My focus areas are **Machine Learning, Deep Learning, and Generative AI**, with a particular interest in computer vision, LLM-powered applications, Tableau BI, and production-style workflows.
+
+I've completed data science and AI/ML internships at **Nexvia Technologies**, **Big Brains**, **Devixo Solutions**, and **FlyRank**, plus fellowships at **Developers Hub Corporation** (Best Award) and **ClickChain Academy**.
 
 I care about **shipped artifacts over tutorials**: custom datasets trained from scratch, deterministic systems that keep models safe, and reproducible, well-tested code.
 
 <table>
 <tr>
-<td width="25%" align="center"><b>Focus</b><br><sub>ML · DL · GenAI · Computer Vision · Data Science</sub></td>
-<td width="25%" align="center"><b>Building with</b><br><sub>Python · TensorFlow / Keras · Scikit-learn · OpenCV</sub></td>
-<td width="25%" align="center"><b>Exploring</b><br><sub>RAG · LangChain · MLOps · AWS</sub></td>
-<td width="25%" align="center"><b>Open to</b><br><sub>ML / AI internships · junior roles</sub></td>
+<td width="25%" align="center"><b>Focus</b><br><sub>ML · DL · GenAI · Computer Vision · BI</sub></td>
+<td width="25%" align="center"><b>Building with</b><br><sub>Python · TensorFlow / PyTorch · YOLO · Tableau</sub></td>
+<td width="25%" align="center"><b>Exploring</b><br><sub>RAG · LangChain · FastAPI · MLOps · AWS</sub></td>
+<td width="25%" align="center"><b>Open to</b><br><sub>ML / AI / Data Science internships &amp; junior roles</sub></td>
 </tr>
 </table>
 
@@ -38,7 +57,44 @@ I care about **shipped artifacts over tutorials**: custom datasets trained from 
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-## Featured Projects
+## Latest Builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/zohaakhawajaa/SENTINEL-AI"><img src="./assets/project-sentinel.svg" alt="Sentinel AI — real-time suspicious activity detection with YOLOv8, pose, and LSTM" width="100%" /></a>
+<p><code>Python</code> <code>YOLOv8 / YOLO11</code> <code>XGBoost</code> <code>CNN/LSTM</code> <code>Streamlit</code></p>
+<p>Real-time public-space monitoring dashboard: a custom YOLOv8 activity detector, YOLO11 pose + XGBoost classification, CNN/LSTM temporal recognition, and frame anomaly scoring with human-in-the-loop review.</p>
+<a href="https://github.com/zohaakhawajaa/SENTINEL-AI">View repository →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/zohaakhawajaa/mediscan-ai"><img src="./assets/project-mediscan.svg" alt="MediScan AI — medical report analysis and DenseNet121 chest X-ray screening with Grad-CAM" width="100%" /></a>
+<p><code>Python</code> <code>Flask</code> <code>PyTorch</code> <code>DenseNet121</code> <code>Grad-CAM</code> <code>pytest</code></p>
+<p>Extracts and presents information from medical reports and PDFs, flags blood-test reference ranges, and offers DenseNet121 chest X-ray screening with Grad-CAM — privacy-first, human-reviewed research prototype.</p>
+<a href="https://github.com/zohaakhawajaa/mediscan-ai">View repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://public.tableau.com/views/RetailSalesPerformanceBusinessInsightsDashboard_17946644458420/RetailSalesPerformanceBusinessInsightsDashboard?:language=en-US&amp;:sid=&amp;:redirect=auth&amp;:display_count=n&amp;:origin=viz_share_link"><img src="./assets/project-tableau.svg" alt="Retail Sales Performance and Business Insights Dashboard in Tableau Public" width="100%" /></a>
+<p><code>Tableau Public</code> <code>KPI Dashboards</code> <code>Data Visualization</code></p>
+<p>Interactive dashboard turning retail data into sales KPIs, regional and category performance comparisons, and actionable business insights.</p>
+<a href="https://public.tableau.com/views/RetailSalesPerformanceBusinessInsightsDashboard_17946644458420/RetailSalesPerformanceBusinessInsightsDashboard?:language=en-US&amp;:sid=&amp;:redirect=auth&amp;:display_count=n&amp;:origin=viz_share_link">Open Tableau dashboard →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/zohaakhawajaa/yeet-arena-game"><img src="./assets/project-yeet.svg" alt="Yeet Arena — Godot 4 arcade fighter with FastAPI leaderboard" width="100%" /></a>
+<p><code>Godot 4</code> <code>GDScript</code> <code>FastAPI</code> <code>SQLite</code> <code>pytest</code></p>
+<p>End-to-end 2D arcade fighting game with a shrinking-cage combat loop, FastAPI + SQLite leaderboard, procedurally generated art and audio, and an automated game + API test suite.</p>
+<a href="https://github.com/zohaakhawajaa/yeet-arena-game">View repository →</a>
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</div>
+
+## More Featured Projects
 
 <table>
 <tr>
@@ -89,7 +145,28 @@ I care about **shipped artifacts over tutorials**: custom datasets trained from 
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
+## Journey
+
+<div align="center">
+  <img src="./assets/journey.svg" alt="Completed internships and fellowships: Nexvia, Big Brains, Devixo Solutions, FlyRank, Developers Hub, ClickChain Academy" width="100%" />
+</div>
+
+- **Nexvia Technologies** — Data Science Intern *(Oct–Nov 2026, completed)*
+- **Big Brains** — AI Automation Engineer Intern *(completed; earlier ML & GenAI internship with recommendation letter)*
+- **Devixo Solutions** — AI/ML Engineer Intern *(completed)*
+- **FlyRank** — Machine Learning Engineering Intern *(Jul–Sep 2026; accepted ranking capstone, 3× Precision@50, CEO recommendation)*
+- **Developers Hub Corporation** — AI & ML Intern *(Dec 2025–Jan 2026; Best Award)*
+- **ClickChain Academy** — Cloud Architecture & DevOps Fellow *(12-week fellowship)*
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</div>
+
 ## Tech Stack
+
+<div align="center">
+  <img src="./assets/constellation.svg" alt="Animated Python skill constellation: TensorFlow, PyTorch, YOLOv8, scikit-learn, Tableau, LangChain, FastAPI, AWS, Streamlit, RAG/FAISS" width="100%" />
+</div>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,cpp,java,git,github,aws,fastapi,mysql" alt="Core tools" />
@@ -110,22 +187,22 @@ I care about **shipped artifacts over tutorials**: custom datasets trained from 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b>Data Visualization &amp; Analysis</b><br>
-<code>Matplotlib</code> <code>Seaborn</code> <code>Plotly</code> <code>ydata-profiling</code>
+<b>Data Visualization &amp; BI</b><br>
+<code>Tableau</code> <code>Matplotlib</code> <code>Seaborn</code> <code>Plotly</code> <code>ydata-profiling</code>
 </td>
 <td width="50%" valign="top">
 <b>Computer Vision</b><br>
-<code>OpenCV</code> <code>YOLOv8</code> <code>Ultralytics</code> <code>Roboflow</code>
+<code>OpenCV</code> <code>YOLOv8</code> <code>Ultralytics</code> <code>Roboflow</code> <code>Grad-CAM</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <b>Generative AI &amp; LLMs</b> <sub>(building &amp; exploring)</sub><br>
-<code>LLM APIs</code> <code>LangChain</code> <code>RAG</code> <code>Embeddings</code>
+<code>LLM APIs</code> <code>LangChain</code> <code>RAG</code> <code>FAISS</code> <code>Embeddings</code>
 </td>
 <td width="50%" valign="top">
 <b>Tools &amp; Deployment</b><br>
-<code>Git</code> <code>GitHub</code> <code>Jupyter</code> <code>Colab</code> <code>Streamlit</code> <code>FastAPI</code> <code>pytest</code> <code>AWS</code>
+<code>Git</code> <code>GitHub</code> <code>Jupyter</code> <code>Colab</code> <code>Streamlit</code> <code>FastAPI</code> <code>pytest</code> <code>AWS</code> <code>Godot 4</code>
 </td>
 </tr>
 </table>
@@ -167,7 +244,7 @@ Uncomment this block after the "Generate Snake" workflow has run at least once
 ## Connect
 
 <p align="center">
-  I'm actively looking for <b>Machine Learning / AI internships and junior roles</b>. The fastest way to reach me:
+  I'm actively looking for <b>Machine Learning / AI / Data Science internships and junior roles</b>. The fastest way to reach me:
 </p>
 
 <table align="center">

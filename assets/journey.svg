@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1000 180" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Internship journey: Nexvia Technologies, Big Brains, Devixo Solutions, FlyRank, Developers Hub Corporation, and ClickChain Academy">
+  <defs>
+    <linearGradient id="jbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="1" stop-color="#0b071c"/>
+    </linearGradient>
+    <linearGradient id="jline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="jglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="180" rx="14" fill="url(#jbg)" stroke="#22d3ee" stroke-opacity="0.22"/>
+  <text x="24" y="28" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#7dd3fc">// TRAJECTORY · COMPLETED INTERNSHIPS &amp; FELLOWSHIPS</text>
+
+  <line x1="80" y1="96" x2="920" y2="96" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="80" y1="96" x2="920" y2="96" stroke="url(#jline)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="840" stroke-dashoffset="840">
+    <animate attributeName="stroke-dashoffset" values="840;0;0" keyTimes="0;0.65;1" dur="8s" repeatCount="indefinite"/>
+  </line>
+  <circle r="5" fill="#67e8f9" filter="url(#jglow)">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M80 96 L920 96"/>
+  </circle>
+
+  <g font-family="'Segoe UI', system-ui, Arial, sans-serif" text-anchor="middle">
+    <!-- Nexvia -->
+    <circle cx="80" cy="96" r="10" fill="#0a1226" stroke="#22d3ee" stroke-width="3"><animate attributeName="r" values="9;12;9" dur="3s" repeatCount="indefinite"/></circle>
+    <text x="80" y="62" font-size="13" font-weight="700" fill="#e0faff">Nexvia</text>
+    <text x="80" y="126" font-size="10.5" fill="#7dd3fc">Data Science</text>
+    <text x="80" y="140" font-size="9.5" fill="#64748b">Oct–Nov 2026</text>
+
+    <!-- Big Brains -->
+    <circle cx="248" cy="96" r="8" fill="#0a1226" stroke="#818cf8" stroke-width="2.5"/>
+    <text x="248" y="140" font-size="13" font-weight="700" fill="#e0e7ff">Big Brains</text>
+    <text x="248" y="62" font-size="10.5" fill="#a5b4fc">AI Automation</text>
+    <text x="248" y="76" font-size="9.5" fill="#64748b">ML / GenAI</text>
+
+    <!-- Devixo -->
+    <circle cx="416" cy="96" r="8" fill="#0a1226" stroke="#a855f7" stroke-width="2.5"/>
+    <text x="416" y="62" font-size="13" font-weight="700" fill="#f3e8ff">Devixo Solutions</text>
+    <text x="416" y="126" font-size="10.5" fill="#d8b4fe">AI/ML Engineer</text>
+
+    <!-- FlyRank -->
+    <circle cx="584" cy="96" r="8" fill="#0a1226" stroke="#34d399" stroke-width="2.5"/>
+    <text x="584" y="140" font-size="13" font-weight="700" fill="#d1fae5">FlyRank</text>
+    <text x="584" y="62" font-size="10.5" fill="#86efac">ML Engineering</text>
+    <text x="584" y="76" font-size="9.5" fill="#64748b">Jul–Sep 2026</text>
+
+    <!-- Developers Hub -->
+    <circle cx="752" cy="96" r="8" fill="#0a1226" stroke="#fbbf24" stroke-width="2.5"/>
+    <text x="752" y="62" font-size="13" font-weight="700" fill="#fef3c7">Developers Hub</text>
+    <text x="752" y="126" font-size="10.5" fill="#fde68a">Best Award</text>
+    <text x="752" y="140" font-size="9.5" fill="#64748b">Dec 2025–Jan 2026</text>
+
+    <!-- ClickChain -->
+    <circle cx="920" cy="96" r="8" fill="#0a1226" stroke="#fb7185" stroke-width="2.5"/>
+    <text x="920" y="140" font-size="13" font-weight="700" fill="#ffe4e6">ClickChain</text>
+    <text x="920" y="62" font-size="10.5" fill="#fda4af">Cloud &amp; DevOps</text>
+    <text x="920" y="76" font-size="9.5" fill="#64748b">12-Week Fellowship</text>
+  </g>
+</svg>

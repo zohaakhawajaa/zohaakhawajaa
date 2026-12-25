@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated neural skill constellation centered on Python with TensorFlow, PyTorch, YOLOv8, Tableau, LangChain, FastAPI, scikit-learn, and AWS">
+  <defs>
+    <radialGradient id="cbg" cx="0.5" cy="0.5" r="0.65">
+      <stop offset="0" stop-color="#0d1630"/>
+      <stop offset="1" stop-color="#050712"/>
+    </radialGradient>
+    <radialGradient id="hubGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.6"/>
+    </linearGradient>
+    <pattern id="cdot" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94a3b8" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="300" fill="url(#cbg)"/>
+  <rect width="1000" height="300" fill="url(#cdot)"/>
+  <circle cx="500" cy="150" r="125" fill="url(#hubGlow)"><animate attributeName="r" values="110;145;110" dur="7s" repeatCount="indefinite"/></circle>
+
+  <!-- orbital rings -->
+  <circle cx="500" cy="150" r="108" fill="none" stroke="#22d3ee" stroke-opacity="0.20" stroke-dasharray="6 10">
+    <animateTransform attributeName="transform" type="rotate" from="0 500 150" to="360 500 150" dur="40s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="150" r="168" fill="none" stroke="#a855f7" stroke-opacity="0.16" stroke-dasharray="3 12">
+    <animateTransform attributeName="transform" type="rotate" from="360 500 150" to="0 500 150" dur="55s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- connections -->
+  <g stroke="url(#edge)" stroke-width="1.6" stroke-opacity="0.7" fill="none">
+    <path d="M500 150 L170 62"/><path d="M500 150 L120 150"/><path d="M500 150 L170 238"/>
+    <path d="M500 150 L330 40"/><path d="M500 150 L330 260"/>
+    <path d="M500 150 L830 62"/><path d="M500 150 L880 150"/><path d="M500 150 L830 238"/>
+    <path d="M500 150 L670 40"/><path d="M500 150 L670 260"/>
+  </g>
+
+  <!-- traveling signals along edges -->
+  <g fill="#67e8f9">
+    <circle r="3.2"><animateMotion dur="3.4s" repeatCount="indefinite" path="M500 150 L170 62"/></circle>
+    <circle r="3.2" fill="#c084fc"><animateMotion dur="3.9s" begin="0.4s" repeatCount="indefinite" path="M500 150 L830 238"/></circle>
+    <circle r="3.2" fill="#34d399"><animateMotion dur="3.1s" begin="0.9s" repeatCount="indefinite" path="M500 150 L120 150"/></circle>
+    <circle r="3.2" fill="#fbbf24"><animateMotion dur="3.6s" begin="1.4s" repeatCount="indefinite" path="M500 150 L880 150"/></circle>
+    <circle r="3.2"><animateMotion dur="3.3s" begin="1.8s" repeatCount="indefinite" path="M500 150 L330 260"/></circle>
+    <circle r="3.2" fill="#c084fc"><animateMotion dur="3.7s" begin="2.2s" repeatCount="indefinite" path="M500 150 L670 40"/></circle>
+  </g>
+
+  <!-- central hub -->
+  <circle cx="500" cy="150" r="46" fill="#0a1226" stroke="#22d3ee" stroke-width="2.5">
+    <animate attributeName="r" values="44;48;44" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="150" r="53" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-dasharray="8 7">
+    <animateTransform attributeName="transform" type="rotate" from="0 500 150" to="-360 500 150" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <text x="500" y="156" text-anchor="middle" font-family="'Segoe UI', system-ui, Arial, sans-serif" font-size="19" font-weight="700" fill="#e0faff">Python</text>
+
+  <!-- satellite nodes -->
+  <g font-family="'Segoe UI', system-ui, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <g><circle cx="170" cy="62" r="34" fill="#0b1226" stroke="#22d3ee" stroke-opacity="0.75"/><text x="170" y="66" fill="#a5f3fc">TensorFlow</text></g>
+    <g><circle cx="120" cy="150" r="34" fill="#0b1226" stroke="#fbbf24" stroke-opacity="0.75"/><text x="120" y="154" fill="#fde68a">PyTorch</text></g>
+    <g><circle cx="170" cy="238" r="34" fill="#0b1226" stroke="#34d399" stroke-opacity="0.75"/><text x="170" y="242" fill="#a7f3d0">YOLOv8</text></g>
+    <g><circle cx="330" cy="40" r="32" fill="#0b1226" stroke="#818cf8" stroke-opacity="0.75"/><text x="330" y="44" fill="#c7d2fe">scikit-learn</text></g>
+    <g><circle cx="330" cy="260" r="32" fill="#0b1226" stroke="#38bdf8" stroke-opacity="0.75"/><text x="330" y="264" fill="#bae6fd">Tableau</text></g>
+    <g><circle cx="830" cy="62" r="34" fill="#0b1226" stroke="#a855f7" stroke-opacity="0.75"/><text x="830" y="66" fill="#e9d5ff">LangChain</text></g>
+    <g><circle cx="880" cy="150" r="34" fill="#0b1226" stroke="#34d399" stroke-opacity="0.75"/><text x="880" y="154" fill="#a7f3d0">FastAPI</text></g>
+    <g><circle cx="830" cy="238" r="34" fill="#0b1226" stroke="#fb923c" stroke-opacity="0.75"/><text x="830" y="242" fill="#fed7aa">AWS</text></g>
+    <g><circle cx="670" cy="40" r="32" fill="#0b1226" stroke="#22d3ee" stroke-opacity="0.75"/><text x="670" y="44" fill="#a5f3fc">Streamlit</text></g>
+    <g><circle cx="670" cy="260" r="34" fill="#0b1226" stroke="#c084fc" stroke-opacity="0.75"/><text x="670" y="264" fill="#e9d5ff">RAG / FAISS</text></g>
+  </g>
+</svg>

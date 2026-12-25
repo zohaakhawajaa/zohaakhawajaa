@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 660 132" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Sentinel AI — real-time suspicious activity detection with YOLOv8, pose, and LSTM">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060c16"/><stop offset="1" stop-color="#061521"/></linearGradient>
+    <linearGradient id="sborder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#34d399"/><stop offset="1" stop-color="#a855f7"/>
+      <animate attributeName="x1" values="-1;0;-1" dur="9s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sbar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="scanner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.8"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+    <radialGradient id="sglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <clipPath id="feedClip"><rect x="452" y="22" width="182" height="88" rx="7"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="658" height="130" rx="15" fill="url(#sbg)" stroke="url(#sborder)" stroke-opacity="0.65" stroke-width="1.3"/>
+  <circle cx="560" cy="66" r="115" fill="url(#sglow)"/>
+  <rect x="1" y="1" width="5" height="130" rx="2.5" fill="url(#sbar)"/>
+  <text x="612" y="118" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="800" fill="#ffffff" opacity="0.05">07</text>
+
+  <text x="28" y="30" font-family="'Consolas', ui-monospace, monospace" font-size="11.5" letter-spacing="2.6" fill="#67e8f9">NEW · 7TH SEMESTER COMPUTER VISION</text>
+  <text x="28" y="68" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#e0faff">Sentinel AI</text>
+  <text x="28" y="95" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#9aa4c7">Suspicious activity detection · real-time monitoring</text>
+  <text x="28" y="115" font-family="'Consolas', monospace" font-size="10.5" fill="#34d399">YOLOv8 · YOLO11 pose · XGBoost · CNN/LSTM · Streamlit</text>
+
+  <!-- monitored feed -->
+  <rect x="452" y="22" width="182" height="88" rx="7" fill="#040a12" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <g clip-path="url(#feedClip)">
+    <g stroke="#22d3ee" stroke-opacity="0.12"><line x1="452" y1="52" x2="634" y2="52"/><line x1="452" y1="82" x2="634" y2="82"/><line x1="512" y1="22" x2="512" y2="110"/><line x1="574" y1="22" x2="574" y2="110"/></g>
+    <!-- silhouettes -->
+    <g fill="#38bdf8" opacity="0.8"><circle cx="508" cy="54" r="8"/><path d="M496 66 h24 l6 42 h-36 z"/></g>
+    <g fill="#fb7185" opacity="0.75"><circle cx="586" cy="58" r="8"/><path d="M574 70 h24 l6 38 h-36 z"/></g>
+    <!-- detection boxes -->
+    <rect x="490" y="42" width="36" height="68" rx="3" fill="none" stroke="#34d399" stroke-width="2">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="568" y="46" width="36" height="64" rx="3" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 4">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <!-- pose keypoints -->
+    <g fill="#e2e8f0"><circle cx="586" cy="58" r="2"/><circle cx="586" cy="74" r="2"/><circle cx="578" cy="88" r="2"/><circle cx="594" cy="88" r="2"/></g>
+    <!-- scanning beam -->
+    <rect x="452" y="12" width="182" height="14" fill="url(#scanner)">
+      <animate attributeName="y" values="8;110;8" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="458" y="27" width="88" height="13" rx="3" fill="#fbbf24" opacity="0.9"><animate attributeName="opacity" values="0.55;1;0.55" dur="1.8s" repeatCount="indefinite"/></rect>
+  <text x="463" y="37" font-family="'Consolas', monospace" font-size="8" font-weight="700" fill="#0b1220">REVIEW CUE</text>
+  <circle cx="624" cy="34" r="3" fill="#34d399"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+</svg>
